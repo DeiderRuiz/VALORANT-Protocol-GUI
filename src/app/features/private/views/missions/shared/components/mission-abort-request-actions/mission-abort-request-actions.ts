@@ -1,11 +1,11 @@
 import { Component, computed, inject, Input, output, signal } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { Modal } from "src/app/shared/components/modal/modal";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { MissionAbortRequest } from 'src/app/features/private/interfaces/missions/abort/mission-abort.interface';
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { Modal } from "@app/shared/components/modal/modal";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { MissionAbortRequest } from '@app/features/private/interfaces/missions/abort/mission-abort.interface';
 
 @Component({
   selector: 'app-mission-abort-request-actions',

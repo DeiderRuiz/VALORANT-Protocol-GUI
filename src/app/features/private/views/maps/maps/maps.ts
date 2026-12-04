@@ -1,18 +1,18 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, computed, inject, signal } from '@angular/core';
 import { MapsService } from '../../../services/maps-service';
 import { Header } from "../../../components/shared/header/header";
-import { AuthService } from 'src/app/features/auth/services/auth-service';
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
+import { AuthService } from '@app/features/auth/services/auth-service';
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
 import { RouterLink } from "@angular/router";
 import { environment } from '@environments/environment';
-import { Modal } from "src/app/shared/components/modal/modal";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { InputImageComponent } from "src/app/shared/components/input-image-component/input-image-component";
+import { Modal } from "@app/shared/components/modal/modal";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { InputImageComponent } from "@app/shared/components/input-image-component/input-image-component";
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GameMap } from '../../../interfaces/maps/maps.interface';
-import { PrimaryIconButton } from "src/app/shared/components/primary-icon-button/primary-icon-button";
+import { PrimaryIconButton } from "@app/shared/components/primary-icon-button/primary-icon-button";
 import { Loader } from "../../../components/shared/loader/loader";
 import { ToastsService } from '../../../services/toasts-service';
 

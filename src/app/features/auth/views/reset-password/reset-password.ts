@@ -2,9 +2,9 @@ import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { AuthService } from '../../services/auth-service';
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
-import { InputComponent } from 'src/app/shared/components/input-component/input-component';
-import { PrimaryButton } from 'src/app/shared/components/primary-button/primary-button';
+import { ToastsService } from '@app/features/private/services/toasts-service';
+import { InputComponent } from '@app/shared/components/input-component/input-component';
+import { PrimaryButton } from '@app/shared/components/primary-button/primary-button';
 import { ResetPasswordRequest } from '../../interfaces/auth.interfaces';
 import { finalize } from 'rxjs';
 

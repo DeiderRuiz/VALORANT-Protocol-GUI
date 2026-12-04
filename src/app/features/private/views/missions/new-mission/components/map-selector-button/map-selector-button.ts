@@ -1,7 +1,7 @@
 import { NgClass } from '@angular/common';
 import { Component, CUSTOM_ELEMENTS_SCHEMA, Input } from '@angular/core';
 import { environment } from '@environments/environment';
-import { GameMap } from 'src/app/features/private/interfaces/maps/maps.interface';
+import { GameMap } from '@app/features/private/interfaces/maps/maps.interface';
 
 @Component({
   selector: 'app-map-selector-button',

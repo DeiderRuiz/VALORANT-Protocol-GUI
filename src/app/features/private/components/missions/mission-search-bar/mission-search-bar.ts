@@ -1,8 +1,8 @@
 import { CUSTOM_ELEMENTS_SCHEMA, Component, ElementRef, HostListener, Input, effect, inject, output, signal, viewChild } from '@angular/core';
-import { PrimaryButton } from 'src/app/shared/components/primary-button/primary-button';
-import { InputComponent } from 'src/app/shared/components/input-component/input-component';
-import { InputCheck } from 'src/app/shared/components/input-check/input-check';
-import { SecondaryButton } from 'src/app/shared/components/secondary-button/secondary-button';
+import { PrimaryButton } from '@app/shared/components/primary-button/primary-button';
+import { InputComponent } from '@app/shared/components/input-component/input-component';
+import { InputCheck } from '@app/shared/components/input-check/input-check';
+import { SecondaryButton } from '@app/shared/components/secondary-button/secondary-button';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { MissionType } from '../../../interfaces/missions/mission-type.interface';
 import { StatusLabelPipe } from '../../../pipes/status-label-pipe';

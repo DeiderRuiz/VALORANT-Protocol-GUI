@@ -1,5 +1,5 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, effect, inject, Input, output, signal } from '@angular/core';
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
+import { ToastsService } from '@app/features/private/services/toasts-service';
 
 @Component({
   selector: 'app-error-toast',

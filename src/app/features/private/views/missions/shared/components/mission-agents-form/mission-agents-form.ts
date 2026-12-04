@@ -2,15 +2,15 @@ import { Component, CUSTOM_ELEMENTS_SCHEMA, inject, Input, output, signal } from
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { environment } from '@environments/environment';
-import { Agent, AgentAndStats } from 'src/app/features/private/interfaces/agents/agents.interface';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
-import { MissionsService } from 'src/app/features/private/services/missions-service';
+import { Agent, AgentAndStats } from '@app/features/private/interfaces/agents/agents.interface';
+import { AgentsService } from '@app/features/private/services/agents-service';
+import { MissionsService } from '@app/features/private/services/missions-service';
 import { AgentSelectorButton } from "../../../new-mission/components/agent-selector-button/agent-selector-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
 import { SelectedAgentBanner } from "../../../new-mission/components/selected-agent-banner/selected-agent-banner";
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { MissionAgents } from 'src/app/features/private/interfaces/missions/mission-request.interface';
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { MissionAgents } from '@app/features/private/interfaces/missions/mission-request.interface';
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
 
 @Component({
   selector: 'app-mission-agents-form',

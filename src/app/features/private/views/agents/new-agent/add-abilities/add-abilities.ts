@@ -1,14 +1,14 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormArray, FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { Header } from "src/app/features/private/components/shared/header/header";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
-import { Ability } from 'src/app/features/private/interfaces/agents/abilities/agent-ability.interface';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
+import { Header } from "@app/features/private/components/shared/header/header";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
+import { Ability } from '@app/features/private/interfaces/agents/abilities/agent-ability.interface';
+import { AgentsService } from '@app/features/private/services/agents-service';
 import { AbilityFormCard } from "../components/ability-form-card/ability-form-card";
-import { AbililtiesService } from 'src/app/features/private/services/abililties-service';
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
+import { AbililtiesService } from '@app/features/private/services/abililties-service';
+import { ToastsService } from '@app/features/private/services/toasts-service';
 
 @Component({
   selector: 'app-add-abilities',

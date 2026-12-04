@@ -1,25 +1,25 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, computed, inject, signal } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { environment } from '@environments/environment';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { MissionsService } from 'src/app/features/private/services/missions-service';
-import { Header } from "src/app/features/private/components/shared/header/header";
+import { AuthService } from '@app/features/auth/services/auth-service';
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { MissionsService } from '@app/features/private/services/missions-service';
+import { Header } from "@app/features/private/components/shared/header/header";
 import { DatePipe } from '@angular/common';
-import { ReportsService } from 'src/app/features/private/services/reports-service';
+import { ReportsService } from '@app/features/private/services/reports-service';
 import { interval, Subscription } from 'rxjs';
-import { MissionAbortRequest } from 'src/app/features/private/interfaces/missions/abort/mission-abort.interface';
-import { AbortMissionService } from 'src/app/features/private/services/abort-mission-service';
-import { UpdateMissionStatusRequest } from 'src/app/features/private/interfaces/missions/status/mission-status-update.interface';
-import { ReportRequest } from 'src/app/features/private/interfaces/missions/reports/mission-report-request.interface';
-import { MissionOutcomeRequest } from 'src/app/features/private/interfaces/missions/outcomes/mission-outcomes.interface';
-import { MissionSidebar } from "src/app/features/private/components/missions/mission-sidebar/mission-sidebar";
-import { StatusLabelPipe } from 'src/app/features/private/pipes/status-label-pipe';
+import { MissionAbortRequest } from '@app/features/private/interfaces/missions/abort/mission-abort.interface';
+import { AbortMissionService } from '@app/features/private/services/abort-mission-service';
+import { UpdateMissionStatusRequest } from '@app/features/private/interfaces/missions/status/mission-status-update.interface';
+import { ReportRequest } from '@app/features/private/interfaces/missions/reports/mission-report-request.interface';
+import { MissionOutcomeRequest } from '@app/features/private/interfaces/missions/outcomes/mission-outcomes.interface';
+import { MissionSidebar } from "@app/features/private/components/missions/mission-sidebar/mission-sidebar";
+import { StatusLabelPipe } from '@app/features/private/pipes/status-label-pipe';
 import { MissionPrimaryActions } from "../components/mission-primary-actions/mission-primary-actions";
 import { MissionAbortRequestActions } from "../components/mission-abort-request-actions/mission-abort-request-actions";
 import { MissionReportActions } from "../components/mission-report-actions/mission-report-actions";
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
+import { ToastsService } from '@app/features/private/services/toasts-service';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
 
 @Component({
   selector: 'app-mission-datail',

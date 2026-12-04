@@ -1,6 +1,6 @@
 import { inject } from '@angular/core';
 import { CanActivateFn, Router } from '@angular/router';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
 
 /* PARA LA RUTA "perfil/:user": Comprueba que el slug en el parametro 
 sea igual al del usuario autenticado */

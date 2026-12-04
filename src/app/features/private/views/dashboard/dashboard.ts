@@ -2,7 +2,7 @@ import { Component, computed, CUSTOM_ELEMENTS_SCHEMA, inject, signal } from '@an
 import { DatePipe } from '@angular/common';
 
 import { DashboardService } from '../../services/dashboard-service';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
 import { environment } from '@environments/environment';
 import { DashboardCard } from "../../components/dashboard-card/dashboard-card";
 import { StatusLabelPipe } from '../../pipes/status-label-pipe';

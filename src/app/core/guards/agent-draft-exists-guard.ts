@@ -1,7 +1,7 @@
 import { inject } from '@angular/core';
 import { CanActivateFn, Router } from '@angular/router';
+import { AgentsService } from '@app/features/private/services/agents-service';
 import { catchError, map, of } from 'rxjs';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
 
 /* Para el formulario que agrega habilidades a agentes en borrador. 
 Busca si existe un agente en borrador con slug igual al parametrode la ruta */

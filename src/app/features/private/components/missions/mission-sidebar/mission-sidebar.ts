@@ -2,7 +2,7 @@ import { Component, Input } from '@angular/core';
 import { Mission } from '../../../interfaces/missions/missions.interface';
 import { DatePipe } from '@angular/common';
 import { environment } from '@environments/environment';
-import { TertiaryIconButton } from "src/app/shared/components/tertiary-icon-button/tertiary-icon-button";
+import { TertiaryIconButton } from "@app/shared/components/tertiary-icon-button/tertiary-icon-button";
 import { RouterLink } from "@angular/router";
 
 @Component({

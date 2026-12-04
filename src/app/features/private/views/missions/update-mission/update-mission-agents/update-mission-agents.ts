@@ -3,16 +3,16 @@ import { FormBuilder } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { environment } from '@environments/environment';
 import { forkJoin, switchMap, tap } from 'rxjs';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
-import { Agent } from 'src/app/features/private/interfaces/agents/agents.interface';
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
-import { MissionsService } from 'src/app/features/private/services/missions-service';
-import { Header } from "src/app/features/private/components/shared/header/header";
-import { MissionAgents } from 'src/app/features/private/interfaces/missions/mission-request.interface';
+import { AuthService } from '@app/features/auth/services/auth-service';
+import { Agent } from '@app/features/private/interfaces/agents/agents.interface';
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { AgentsService } from '@app/features/private/services/agents-service';
+import { MissionsService } from '@app/features/private/services/missions-service';
+import { Header } from "@app/features/private/components/shared/header/header";
+import { MissionAgents } from '@app/features/private/interfaces/missions/mission-request.interface';
 import { MissionAgentsForm } from "../../shared/components/mission-agents-form/mission-agents-form";
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
+import { ToastsService } from '@app/features/private/services/toasts-service';
 
 @Component({
   selector: 'app-update-mission-agents',

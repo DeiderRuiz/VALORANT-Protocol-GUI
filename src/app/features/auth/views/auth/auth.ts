@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { ErrorToast } from 'src/app/shared/components/error-toast/error-toast';
-import { SuccessToast } from 'src/app/shared/components/success-toast/success-toast';
+import { ErrorToast } from '@app/shared/components/error-toast/error-toast';
+import { SuccessToast } from '@app/shared/components/success-toast/success-toast';
 
 @Component({
   selector: 'app-auth',

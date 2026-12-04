@@ -3,9 +3,9 @@ import { Router, RouterLink } from '@angular/router';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { AuthService } from '../../services/auth-service';
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { ToastsService } from '@app/features/private/services/toasts-service';
 
 @Component({
   selector: 'app-login',

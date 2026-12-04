@@ -1,8 +1,8 @@
 import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from '../../components/shared/navbar/navbar';
-import { SuccessToast } from "src/app/shared/components/success-toast/success-toast";
-import { ErrorToast } from "src/app/shared/components/error-toast/error-toast";
+import { SuccessToast } from "@app/shared/components/success-toast/success-toast";
+import { ErrorToast } from "@app/shared/components/error-toast/error-toast";
 import { NotificationsService } from '../../services/notifications-service';
 import { interval, Subscription } from 'rxjs';
 

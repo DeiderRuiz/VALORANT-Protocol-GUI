@@ -1,6 +1,6 @@
 import { Component, computed, CUSTOM_ELEMENTS_SCHEMA, ElementRef, HostListener, inject, input, Input, signal, viewChild } from '@angular/core';
 import { Router, RouterLink } from "@angular/router";
-import { AuthService } from 'src/app/features/auth/services/auth-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
 import { Notification, NotificationPivot } from '../../../interfaces/notifications/notifications.interface';
 import { DatePipe, NgClass } from '@angular/common';
 import { NotificationsService } from '../../../services/notifications-service';

@@ -1,7 +1,7 @@
 import { Component, Input } from '@angular/core';
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { InputImageComponent } from "src/app/shared/components/input-image-component/input-image-component";
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { InputImageComponent } from "@app/shared/components/input-image-component/input-image-component";
 import { FormGroup } from '@angular/forms';
 
 @Component({

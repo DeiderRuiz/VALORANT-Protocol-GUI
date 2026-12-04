@@ -4,15 +4,15 @@ import { Router } from "@angular/router";
 
 import { Agent } from '../../../../interfaces/agents/agents.interface';
 import { MissionsService } from '../../../../services/missions-service';
-import { Header } from "src/app/features/private/components/shared/header/header";
+import { Header } from "@app/features/private/components/shared/header/header";
 import { environment } from '@environments/environment';
-import { MissionDraft } from 'src/app/features/private/interfaces/missions/mission-draft.interface';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
-import { MapsService } from 'src/app/features/private/services/maps-service';
+import { MissionDraft } from '@app/features/private/interfaces/missions/mission-draft.interface';
+import { AgentsService } from '@app/features/private/services/agents-service';
+import { MapsService } from '@app/features/private/services/maps-service';
 import { MissionAgentsForm } from "../../shared/components/mission-agents-form/mission-agents-form";
-import { MissionAgents, MissionDetails } from 'src/app/features/private/interfaces/missions/mission-request.interface';
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
+import { MissionAgents, MissionDetails } from '@app/features/private/interfaces/missions/mission-request.interface';
+import { ToastsService } from '@app/features/private/services/toasts-service';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
 
 @Component({
   selector: 'app-select-agents',

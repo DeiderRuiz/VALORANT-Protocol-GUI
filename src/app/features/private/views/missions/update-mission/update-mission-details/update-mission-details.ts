@@ -1,18 +1,18 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, inject, signal } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { MissionsService } from 'src/app/features/private/services/missions-service';
-import { Header } from "src/app/features/private/components/shared/header/header";
-import { MapsService } from 'src/app/features/private/services/maps-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { MissionsService } from '@app/features/private/services/missions-service';
+import { Header } from "@app/features/private/components/shared/header/header";
+import { MapsService } from '@app/features/private/services/maps-service';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
-import { GameMap } from 'src/app/features/private/interfaces/maps/maps.interface';
-import { MissionDraft } from 'src/app/features/private/interfaces/missions/mission-draft.interface';
+import { GameMap } from '@app/features/private/interfaces/maps/maps.interface';
+import { MissionDraft } from '@app/features/private/interfaces/missions/mission-draft.interface';
 import { forkJoin } from 'rxjs';
 import { MissionDetailsForm } from "../../shared/components/mission-details-form/mission-details-form";
-import { MissionDetails } from 'src/app/features/private/interfaces/missions/mission-request.interface';
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
+import { MissionDetails } from '@app/features/private/interfaces/missions/mission-request.interface';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
+import { ToastsService } from '@app/features/private/services/toasts-service';
 
 @Component({
   selector: 'app-update-mission-details',

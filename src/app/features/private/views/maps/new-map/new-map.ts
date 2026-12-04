@@ -1,13 +1,13 @@
 import { Component, inject, signal } from '@angular/core';
 import { Header } from "../../../components/shared/header/header";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { MapsService } from '../../../services/maps-service';
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { InputImageComponent } from "src/app/shared/components/input-image-component/input-image-component";
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { InputImageComponent } from "@app/shared/components/input-image-component/input-image-component";
 import { ToastsService } from '../../../services/toasts-service';
 
 @Component({

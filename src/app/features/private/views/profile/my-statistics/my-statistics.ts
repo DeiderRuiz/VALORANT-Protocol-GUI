@@ -4,7 +4,7 @@ import { AgentStats } from "../../../components/agents/agent-stats/agent-stats";
 import { environment } from '@environments/environment';
 import { BreadcrumbService } from '../../../services/breadcrumb-service';
 import { ProfileService } from '../../../services/profile-service';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
 import { Agent } from '../../../interfaces/agents/agents.interface';
 import { AgentsService } from '../../../services/agents-service';
 import { StatisticsService } from '../../../services/statistics-service';

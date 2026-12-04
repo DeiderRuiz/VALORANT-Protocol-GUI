@@ -1,19 +1,19 @@
 import { Component, inject, signal } from '@angular/core';
-import { Header } from "src/app/features/private/components/shared/header/header";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
+import { Header } from "@app/features/private/components/shared/header/header";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { InputImageComponent } from "src/app/shared/components/input-image-component/input-image-component";
-import { SelectComponent } from "src/app/shared/components/select-component/select-component";
-import { CountriesService } from 'src/app/features/private/services/countries-service';
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { AgentsService } from 'src/app/features/private/services/agents-service';
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { InputImageComponent } from "@app/shared/components/input-image-component/input-image-component";
+import { SelectComponent } from "@app/shared/components/select-component/select-component";
+import { CountriesService } from '@app/features/private/services/countries-service';
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { AgentsService } from '@app/features/private/services/agents-service';
 import { AgentDraftCard } from "../components/agent-draft-card/agent-draft-card";
-import { Agent } from 'src/app/features/private/interfaces/agents/agents.interface';
-import { AgentDraft } from 'src/app/features/private/interfaces/agents/agent-draft.interface';
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
+import { Agent } from '@app/features/private/interfaces/agents/agents.interface';
+import { AgentDraft } from '@app/features/private/interfaces/agents/agent-draft.interface';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
 
 @Component({
   selector: 'app-new-agent',

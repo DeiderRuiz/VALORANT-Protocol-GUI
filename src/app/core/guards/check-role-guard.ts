@@ -1,6 +1,6 @@
 import { inject } from '@angular/core';
 import { CanMatchFn, Router } from '@angular/router';
-import { AuthService } from 'src/app/features/auth/services/auth-service';
+import { AuthService } from '@app/features/auth/services/auth-service';
 
 // Para proteger rutas del acceso de usuarios con roles no permitidos
 export const checkRoleGuard: CanMatchFn = (route, segments) => {

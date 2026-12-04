@@ -1,18 +1,18 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA, inject, Input, signal, output, computed } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { GameMap } from 'src/app/features/private/interfaces/maps/maps.interface';
-import { MissionType } from 'src/app/features/private/interfaces/missions/mission-type.interface';
-import { MissionsService } from 'src/app/features/private/services/missions-service';
-import { InputComponent } from "src/app/shared/components/input-component/input-component";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { InputDatetimeComponent } from "src/app/shared/components/input-datetime-component/input-datetime-component";
-import { SelectComponent } from "src/app/shared/components/select-component/select-component";
+import { GameMap } from '@app/features/private/interfaces/maps/maps.interface';
+import { MissionType } from '@app/features/private/interfaces/missions/mission-type.interface';
+import { MissionsService } from '@app/features/private/services/missions-service';
+import { InputComponent } from "@app/shared/components/input-component/input-component";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { InputDatetimeComponent } from "@app/shared/components/input-datetime-component/input-datetime-component";
+import { SelectComponent } from "@app/shared/components/select-component/select-component";
 import { MapSelectorButton } from "../../../new-mission/components/map-selector-button/map-selector-button";
-import { MissionDetails } from 'src/app/features/private/interfaces/missions/mission-request.interface';
+import { MissionDetails } from '@app/features/private/interfaces/missions/mission-request.interface';
 import { Mission } from '../../../../../interfaces/missions/missions.interface';
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
 
 @Component({
   selector: 'app-mission-details-form',

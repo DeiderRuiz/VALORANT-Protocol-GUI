@@ -1,14 +1,14 @@
 import { Component, inject, Input, output, signal } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
-import { MissionAbortRequest } from 'src/app/features/private/interfaces/missions/abort/mission-abort.interface';
-import { Mission } from 'src/app/features/private/interfaces/missions/missions.interface';
-import { ReportRequest } from 'src/app/features/private/interfaces/missions/reports/mission-report-request.interface';
-import { UpdateMissionStatusRequest } from 'src/app/features/private/interfaces/missions/status/mission-status-update.interface';
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { TextareaComponent } from "src/app/shared/components/textarea-component/textarea-component";
-import { InputImageComponent } from "src/app/shared/components/input-image-component/input-image-component";
-import { Modal } from "src/app/shared/components/modal/modal";
+import { MissionAbortRequest } from '@app/features/private/interfaces/missions/abort/mission-abort.interface';
+import { Mission } from '@app/features/private/interfaces/missions/missions.interface';
+import { ReportRequest } from '@app/features/private/interfaces/missions/reports/mission-report-request.interface';
+import { UpdateMissionStatusRequest } from '@app/features/private/interfaces/missions/status/mission-status-update.interface';
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { TextareaComponent } from "@app/shared/components/textarea-component/textarea-component";
+import { InputImageComponent } from "@app/shared/components/input-image-component/input-image-component";
+import { Modal } from "@app/shared/components/modal/modal";
 import { RouterLink } from "@angular/router";
 
 @Component({

@@ -1,4 +1,4 @@
-import { User } from "src/app/features/auth/interfaces/auth.interfaces";
+import { User } from "@app/features/auth/interfaces/auth.interfaces";
 import { AgentClass } from "./classes/agent-class.interface";
 import { Nationality } from "./nationalities/agent-nationalities.interface";
 

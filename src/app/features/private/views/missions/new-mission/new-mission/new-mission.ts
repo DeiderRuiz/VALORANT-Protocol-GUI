@@ -2,19 +2,19 @@ import { Component, CUSTOM_ELEMENTS_SCHEMA, inject, signal } from '@angular/core
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from "@angular/router";
 
-import { MissionsService } from 'src/app/features/private/services/missions-service';
-import { MapsService } from 'src/app/features/private/services/maps-service';
-import { GameMap } from 'src/app/features/private/interfaces/maps/maps.interface';
-import { Header } from 'src/app/features/private/components/shared/header/header';
-import { MissionDraft } from 'src/app/features/private/interfaces/missions/mission-draft.interface';
-import { AgentsService } from 'src/app/features/private/services/agents-service';
+import { MissionsService } from '@app/features/private/services/missions-service';
+import { MapsService } from '@app/features/private/services/maps-service';
+import { GameMap } from '@app/features/private/interfaces/maps/maps.interface';
+import { Header } from '@app/features/private/components/shared/header/header';
+import { MissionDraft } from '@app/features/private/interfaces/missions/mission-draft.interface';
+import { AgentsService } from '@app/features/private/services/agents-service';
 import { MissionDetailsForm } from "../../shared/components/mission-details-form/mission-details-form";
-import { MissionDetails } from 'src/app/features/private/interfaces/missions/mission-request.interface';
-import { Modal } from "src/app/shared/components/modal/modal";
-import { SecondaryButton } from "src/app/shared/components/secondary-button/secondary-button";
-import { PrimaryButton } from "src/app/shared/components/primary-button/primary-button";
-import { ToastsService } from 'src/app/features/private/services/toasts-service';
-import { Loader } from "src/app/features/private/components/shared/loader/loader";
+import { MissionDetails } from '@app/features/private/interfaces/missions/mission-request.interface';
+import { Modal } from "@app/shared/components/modal/modal";
+import { SecondaryButton } from "@app/shared/components/secondary-button/secondary-button";
+import { PrimaryButton } from "@app/shared/components/primary-button/primary-button";
+import { ToastsService } from '@app/features/private/services/toasts-service';
+import { Loader } from "@app/features/private/components/shared/loader/loader";
 
 @Component({
   selector: 'app-new-mission',

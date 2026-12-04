@@ -1,5 +1,5 @@
 import { Component, computed, CUSTOM_ELEMENTS_SCHEMA, input, Input, output } from '@angular/core';
-import { PrimaryButton } from 'src/app/shared/components/primary-button/primary-button';
+import { PrimaryButton } from '@app/shared/components/primary-button/primary-button';
 import { PaginatedResponse } from '../../../interfaces/paginated-response.interface';
 import { Mission } from '../../../interfaces/missions/missions.interface';
 
