@@ -23,7 +23,7 @@ export interface Agent {
     agent_photo: string;
     nationality_id?: number;
     class_id: number;
-    available: number;
+    available: boolean;
     abilities: Ability[];
     nationality?: Nationality;
     class: AgentClass;

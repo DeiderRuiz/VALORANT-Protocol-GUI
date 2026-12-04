@@ -7,7 +7,7 @@
                         (seleccionar)="agentePreseleccionado.set(agente)" 
                         [isSelected]="isSelected(agente.agent.id)" 
                         [isSpaceAvailable]="isSpaceAvailable()" 
-                        [isAgentAvailable]="agente.agent.available === 1"
+                        [isAgentAvailable]="agente.agent.available === true"
                         [isAssigned]="isSelectable(agente.agent)"
                         [urlImage]="storageUrl + agente.agent.profile_photo" 
                         [agentName]="agente.agent.name"

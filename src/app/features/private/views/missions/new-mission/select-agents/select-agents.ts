@@ -38,7 +38,7 @@ export default class SelectAgents {
   agentePreseleccionado = signal<Agent | null>(null);
   agentesSeleccionados = signal<(Agent | null)[]>([ null, null, null, null, null ]);
 
-  missioDetails = signal<MissionDetails | null>(null)
+  missioDetails = signal<MissionDetails | null>(null);
 
   // Obtener la lista de agentes
   ngOnInit() {
@@ -79,7 +79,9 @@ export default class SelectAgents {
         this.toastsService.showSuccessMsg(response.message);
       },
       error: err => {
-        this.toastsService.showErrorMsg(err.error?.message);
+        const errors: Record<string, string[]> = err.error?.errors ?? {};
+        const firstError = Object.values(errors).flat()[0];
+        this.toastsService.showErrorMsg(firstError ?? 'Error de validación');
       }
     })
   }
